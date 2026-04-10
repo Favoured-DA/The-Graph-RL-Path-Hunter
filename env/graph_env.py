@@ -28,3 +28,4 @@ class MoneyLaunderingEnv(gym.Env):
         # 2. Calculate Reward (Did we find a suspicious layering pattern?)
         # 3. Check if we reached the 'Integration' point (End of path)
         pass
+    
