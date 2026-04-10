@@ -1,0 +1,16 @@
+# Core ML & Graph
+torch>=2.4.0
+torch-geometric>=2.6.0
+networkx>=3.0
+
+# Reinforcement Learning
+gymnasium>=0.29.0
+stable-baselines3>=2.3.0
+shimmy[gymany]>=1.3.0  # Compatibility layer
+
+# Data & Viz
+pandas
+numpy
+matplotlib
+pyvis        # For interactive graph HTML exports
+streamlit    # For your 2026 dashboard
